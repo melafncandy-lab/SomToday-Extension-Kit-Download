@@ -47,19 +47,32 @@ Deze extensions is een **onofficieel community-project** en is niet verbonden aa
 Volg deze simpele stappen om je eigen Groq API-key aan te maken!
 
 1️⃣ Open Groq
+
 🌐 Ga naar: https://console.groq.com/keys
+
 2️⃣ Log in
+
 🔑 Log in met je Google-account of maak een nieuw Groq-account aan.
+
 3️⃣ Ga naar API Keys
+
 📋 Je komt nu op de pagina API Keys. Hier kun je nieuwe API-keys aanmaken.
+
 4️⃣ Maak een nieuwe API-key
+
 ➕ Klik op de knop Create API Key.
+
 5️⃣ Geef je API-key een naam
+
 ✏️ Vul een naam in, bijvoorbeeld Mijn API Key of SOMtoday+.
 Klik daarna op Submit.
+
 6️⃣ Kopieer je API-key
+
 📥 Je API-key verschijnt nu op je scherm. Klik op het kopieericoontje om hem te kopiëren.
+
 7️⃣ Klaar!
+
 🎉 Je hebt nu succesvol een Groq API-key aangemaakt! Je kunt deze nu invoeren in de applicatie of extensie die om je API-key vraagt.
 
 ⚠️ BELANGRIJK: Deel je API-key met niemand! Bewaar hem veilig en plaats hem nooit openbaar op internet. (je kunt ook je eigen betaalde api key maken maar dit is de slechte gratis versie)
