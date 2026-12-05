@@ -10,6 +10,7 @@ Je kunt de **Somtoday Pack Opener Extension En de SomToday + Extension** direct 
 
 👉 [**📦 Download Somtoday Pack Opener (.zip)**](./somtoday-packs-extension-1.9.0.zip)
 👉 [**📦 Download Somtoday + Extension (.zip)**](./somtoday-plus-v6-tekststijlen-1.0.2.zip)
+👉 [**📦 Download SomToday Chaos (.zip)**](./somtoday-chaos.zip)
 
 
 ## 🛠️ Installeren
