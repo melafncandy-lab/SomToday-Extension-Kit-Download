@@ -11,15 +11,17 @@ Je kunt de **Somtoday Pack Opener Extension En de SomToday + Extension** direct 
 👉 [**📦 Download Somtoday Pack Opener (.zip)**](./somtoday-packs-extension-1.9.0.zip)
 👉 [**📦 Download Somtoday + Extension (.zip)**](./somtoday-plus-v6-tekststijlen-1.0.2.zip)
 
+
 ## 🛠️ Installeren
 
 1. Download de ZIP via de link hierboven.
-2. Pak het ZIP-bestand uit.
-3. Open je browser en ga naar de pagina voor extensies, tiep in je zoekbalk: chrome://extensions/.
-4. Zet **Developer Mode / Ontwikkelaarsmodus** aan.
-5. Kies **Load unpacked / Uitgepakte extensie laden**.
-6. Selecteer de uitgepakte map van de Somtoday Pack Opener.
-7. Klaar! 🚀
+2. Download Doe je door op View Raw Te drukken
+3. Pak het ZIP-bestand uit.
+4. Open je browser en ga naar de pagina voor extensies, tiep in je zoekbalk: chrome://extensions/.
+5. Zet **Developer Mode / Ontwikkelaarsmodus** aan.
+6. Kies **Load unpacked / Uitgepakte extensie laden**.
+7. Selecteer de uitgepakte map van de Somtoday Pack Opener.
+8. Klaar! 🚀
 
 ## ✨ Features
 
