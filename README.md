@@ -4,7 +4,7 @@ Een handige browser extension waarmee je de **Somtoday Pack Opener, SomToday + e
 
 ## ⬇️ Download
 
-Je kunt de **Somtoday Pack Opener Extension** direct downloaden via de onderstaande link:
+Je kunt de **Somtoday Pack Opener Extension En de SomToday + Extension** direct downloaden via de onderstaande link:
 
 👉 [**📦 Download Somtoday Pack Opener (.zip)**](./somtoday-packs-extension.zip)
 👉 [**📦 Download Somtoday + Extension (.zip)**](./somtoday-plus-v6-tekststijlen.zip)
