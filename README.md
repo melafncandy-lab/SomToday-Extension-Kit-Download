@@ -1,3 +1,5 @@
+## 📜 Disclaimer! Je kan maar 1 extensie tegelijk gebruiken!
+
 # 📦 SomToday Extension Kit
 
 Een handige browser extension waarmee je de **Somtoday Pack Opener, SomToday + en meer** kunt gebruiken! 🎉
@@ -21,7 +23,8 @@ Je kunt de **Somtoday Pack Opener Extension En de SomToday + Extension** direct 
 
 ## ✨ Features
 
-* 📦 Somtoday Pack Opener
+* 📦 Somtoday Pack Opener, Opent jouw cijfers als voetbal kaarten.
+* ✨ SomToday +, 25 Meer Tabletten in SomToday
 * ⚡ Snel en eenvoudig
 * 🌐 Werkt als browser extension
 * 🔄 Regelmatig updates
