@@ -1,6 +1,6 @@
-# 📦 Somtoday Pack Opener
+# 📦 SomToday Extension Kit
 
-Een handige browser extension waarmee je de **Somtoday Pack Opener** kunt gebruiken! 🎉
+Een handige browser extension waarmee je de **Somtoday Pack Opener, SomToday + en meer** kunt gebruiken! 🎉
 
 ## ⬇️ Download
 
