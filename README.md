@@ -22,7 +22,7 @@ Je kunt de ** Somtoday Extension ** direct downloaden via de onderstaande links:
 4. Open je browser en ga naar de pagina voor extensies, tiep in je zoekbalk: chrome://extensions/.
 5. Zet **Developer Mode / Ontwikkelaarsmodus** aan.
 6. Kies **Load unpacked / Uitgepakte extensie laden**.
-7. Selecteer de uitgepakte map van de Somtoday Pack Opener.
+7. Selecteer de uitgepakte map van de Somtoday Extensie.
 8. Klaar! 🚀
 
 ## ✨ Features
