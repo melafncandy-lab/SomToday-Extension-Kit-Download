@@ -31,6 +31,7 @@ Je kunt de ** Somtoday Extension ** direct downloaden via de onderstaande links:
 * ✨ SomToday +, 25 Meer Tabletten in SomToday
 * 🤖 SomToday Ai Buddy, Ai die je scherm bekijkt en vragen beantwoord
 * 😵‍💫 SomToday Chaos, Elke 15 seconden nieuwe chaos event
+* 🪙 SomToday Chest Opener, Opent jouw cijfers als chest
 * ⚡ Snel en eenvoudig
 * 🌐 Werkt als browser extension
 * 🔄 Regelmatig updates
