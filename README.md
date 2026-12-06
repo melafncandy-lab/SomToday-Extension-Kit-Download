@@ -6,12 +6,12 @@ Een handige browser extension waarmee je de **Somtoday Pack Opener, SomToday + e
 
 ## ⬇️ Download
 
-Je kunt de ** Somtoday Extension ** direct downloaden via de onderstaande links:
+Je kunt de ** Somtoday Extension(s) ** direct downloaden via de onderstaande links:
 
-👉 [**📦 Download Somtoday Pack Opener (.zip)**](./somtoday-packs-extension-1.9.0.zip)
-👉 [**📦 Download Somtoday + Extension (.zip)**](./somtoday-plus-v6-tekststijlen-1.0.2.zip)
-👉 [**📦 Download SomToday Chaos (.zip)**](./somtoday-chaos.zip)
-👉 [**📦 Download SomToday Ai Buddy (.zip)**](./somtoday-buddy-1.1.0.zip)
+V1.👉 [**📦 Download Somtoday Pack Opener (.zip)**](./somtoday-packs-extension-1.9.0.zip)
+V1.👉 [**📦 Download Somtoday + Extension (.zip)**](./somtoday-plus-v6-tekststijlen-1.0.2.zip)
+V1.👉 [**📦 Download SomToday Chaos (.zip)**](./somtoday-chaos.zip)
+V1.👉 [**📦 Download SomToday Ai Buddy (.zip)**](./somtoday-buddy-1.1.0.zip)
 
 
 ## 🛠️ Installeren
@@ -34,12 +34,13 @@ Je kunt de ** Somtoday Extension ** direct downloaden via de onderstaande links:
 * 🪙 SomToday Chest Opener, Opent jouw cijfers als chest
 * ⚡ Snel en eenvoudig
 * 🌐 Werkt als browser extension
-* 🔄 Regelmatig updates
+* 🔄 Regelmatig updates-updates moeten opnieuw gedownload worden en geinstaleert worden via de SomToday-Extension-Kit
 
 ## 📜 Disclaimer
 
 Deze extensions is een **onofficieel community-project** en is niet verbonden aan of goedgekeurd door Somtoday.
 
+Kijk naast de download welke versie het is v1 is de eerste versie hoe hoger hoe nieuwer
 ---
 
 ⭐ **Vind je het project leuk? Geef de repository een star!**
