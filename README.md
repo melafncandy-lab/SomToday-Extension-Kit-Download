@@ -32,6 +32,7 @@ V1.👉 [**📦 Download SomToday Ai Buddy (.zip)**](./somtoday-buddy-1.1.0.zip)
 * 🤖 SomToday Ai Buddy, Ai die je scherm bekijkt en vragen beantwoord
 * 😵‍💫 SomToday Chaos, Elke 15 seconden nieuwe chaos event
 * 🪙 SomToday Chest Opener, Opent jouw cijfers als chest
+* 🐶 SomToday PetSimulator, Custom Somtodaty pets om te collecten en missies mee doen
 * ⚡ Snel en eenvoudig
 * 🌐 Werkt als browser extension
 * 🔄 Regelmatig updates-updates moeten opnieuw gedownload worden en geinstaleert worden via de SomToday-Extension-Kit
