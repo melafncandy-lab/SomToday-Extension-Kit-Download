@@ -77,4 +77,4 @@ Klik daarna op Submit.
 
 🎉 Je hebt nu succesvol een Groq API-key aangemaakt! Je kunt deze nu invoeren in de applicatie of extensie die om je API-key vraagt.
 
-⚠️ BELANGRIJK: Deel je API-key met niemand! Bewaar hem veilig en plaats hem nooit openbaar op internet. (je kunt ook je eigen betaalde api key maken maar dit is de slechte gratis versie)
+⚠️ BELANGRIJK: Deel je API-key met niemand! Bewaar hem veilig en plaats hem nooit openbaar op internet. (je kunt ook je eigen betaalde api key maken maar dit is de slechte gratis versie) - door het gebruiken van het zwakeren model zal buddy vaker een time out kriigen
