@@ -13,7 +13,7 @@ V1.👉 [**📦 Download Somtoday + Extension (.zip)**](./somtoday-plus-v6-tekst
 V1.👉 [**📦 Download SomToday Chaos (.zip)**](./somtoday-chaos.zip)
 V1.👉 [**📦 Download SomToday Ai Buddy (.zip)**](./somtoday-buddy-1.1.0.zip)
 V1.👉 [**📦 Download SomToday Ai Buddy (.zip)**](./somtoday-kistencijfers-v3.zip)
-V1.👉 [**📦 Download SomToday Ai Buddy (.zip)**](./somtoday-kistencijfers-v3.zip)
+V1.👉 [**📦 Download SomToday Ai Buddy (.zip)**](./somtoday-pet-simulator-v2(1),zip)
 
 ## 🛠️ Installeren
 
